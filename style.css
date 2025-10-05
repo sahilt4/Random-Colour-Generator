@@ -1,0 +1,14 @@
+.box{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap : 20px;
+}
